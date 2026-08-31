@@ -24,7 +24,7 @@
     CREATING: "[CREATING]", 
   };
   
-  const SESSION_DESCRIPTION = `Customise freely but keep [LS] in the name for auto-sync. Give me a ⭐: https://github.com/wallandteen/leetsession`;
+  const SESSION_DESCRIPTION = `Customise freely but keep [LS] in the name for auto-sync. Give me a ⭐: gh/wallandteen/leetsession`;
 
   const CONFIG = Object.freeze({
     BTN_ID: "leet-session-btn",
